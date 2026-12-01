@@ -14,7 +14,7 @@ AWA has no maroon colour. The deep maroon look is AWA Red `#CF0101` light fading
 `.aw.red`: AWA Red with a soft white lift top-left and a faint black falloff bottom-right. White text, black accents, the all-white logo (the header swaps it automatically). Good for CTA slides, report-card headers, ticket bodies.
 
 ## White
-`.aw.white`: white with a very faint red glow in one corner. Black text, red accent, the dark logo (automatic). Use it to alternate the feed: if the previous post was dark-dominant, make the next cover white-dominant, and vice versa (clients/agency-workplaces/requests.md, from CP-012).
+`.aw.white`: white with a very faint red glow in one corner. Black text, red accent, the dark logo (automatic). Use it to alternate the feed: if the previous post was dark-dominant, make the next cover white-dominant, and vice versa (clients/agency-workplaces/standing-requests.md, from CP-012).
 
 ## Paper (scrapbook and letter posts only)
 `.aw.paper`: Paper `#F6F1EA`. Black text, red accent, the dark logo (automatic). Only for scrapbook and letter-style posts (torn notes, polaroids, letters, report-style paper props inside those posts). Never as a general light background: use white for that.

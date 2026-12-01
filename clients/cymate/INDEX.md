@@ -10,7 +10,7 @@ Cymate (cymate.io, @cymate.io on Instagram) is a US-based B2B cold outbound agen
 
 ## Files in this folder
 - `brand.md`: background, colours, logo, social bar, type, signature elements, Wesley rules, direction
-- `requests.md`: standing requests and preferences for Cymate graphics, quoted from the skill
+- `standing-requests.md`: standing requests and preferences for Cymate graphics, quoted from the skill
 - `REQUESTS.md`: request log, newest first
 - `voice-and-captions.md`: Cymate voice, the facts rule, the four-part caption, platform versions, hashtags
 - `content-log.md`: everything made or posted so far, with style and background (used for the duplicate check)

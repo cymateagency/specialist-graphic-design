@@ -6,11 +6,13 @@ One folder per client: `clients/<slug>/`. The slug is lowercase with hyphens (`a
 | --- | --- |
 | `INDEX.md` | Short overview of the client and what each file in the folder holds. Read it first. The run-agent loader needs it: `CLIENT=<slug> run-agent.sh ...` loads `clients/<slug>/` from the target repo, plus `brand.md` from the other specialist repos. |
 | `brand.md` | Brand guidelines: colors, fonts, logo, tone, do and don't. |
-| `requests.md` | Special requests and standing preferences for graphic design. |
+| `standing-requests.md` | Special requests and standing preferences for graphic design. |
 | `REQUESTS.md` | Running request log, newest on top: date, who asked (Slack name, channel), what they asked, decisions, links. |
 | `examples/` | Approved examples and assets. Small files only; link big media instead of committing it. |
 
 No `client.json` in this repo: it is public, so the routing entries (aliases, Slack channels, contacts, CSM bot) live in the private specialist repos only.
+
+The standing preferences file is `standing-requests.md`, not `requests.md`: on macOS, where file names ignore case, `requests.md` and `REQUESTS.md` would be the same file and overwrite each other.
 
 Other files are fine when `INDEX.md` lists them (for example a status file or a style spec).
 

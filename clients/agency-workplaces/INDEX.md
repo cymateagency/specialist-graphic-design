@@ -9,7 +9,7 @@ Agency Workplaces (AWA) is a workplace culture recognition platform for agencies
 
 ## Files in this folder
 - `brand.md`: brand guidelines (colours, logo, type, signature devices, people and photos, direction)
-- `requests.md`: Vissey's standing taste rules for AWA graphics, learned from her feedback on real posts (was the skill's `taste.md`)
+- `standing-requests.md`: Vissey's standing taste rules for AWA graphics, learned from her feedback on real posts (was the skill's `taste.md`)
 - `REQUESTS.md`: request log, newest first
 - `voice-and-captions.md`: AWA voice, hard rules on facts and people, the caption format, hashtags
 - `funnel.md`: what TOF, MOF and BOF mean for AWA, CTAs per stage, topic bank, batch planning

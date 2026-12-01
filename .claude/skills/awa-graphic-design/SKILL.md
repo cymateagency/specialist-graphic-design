@@ -10,13 +10,13 @@ Vissey (Social Media Manager and Creative Lead) runs content for Agency Workplac
 The look is soft, warm and premium, never flat: black with red light rising from below, blur and soft shadows for depth, rounded Poppins headlines that mix light and bold, and a real-world element (a photo, a device, paper, UI) in every post. Vissey likes fast iterations: make the thing, show it, let her react. Don't ask a list of questions up front. Only finished work is shown.
 
 ## Client rules
-AWA's rules live in `clients/agency-workplaces/`. Paths that start with `clients/` are from the repo root (from this skill folder that is `../../../clients/agency-workplaces/`); `references/`, `templates/`, `scripts/` and `assets/` are inside this skill folder. Read `INDEX.md`, `brand.md` and `requests.md` there first. The same folder holds `voice-and-captions.md`, `funnel.md`, `content-log.md`, the request log `REQUESTS.md` and `examples/inspiration.md`.
+AWA's rules live in `clients/agency-workplaces/`. Paths that start with `clients/` are from the repo root (from this skill folder that is `../../../clients/agency-workplaces/`); `references/`, `templates/`, `scripts/` and `assets/` are inside this skill folder. Read `INDEX.md`, `brand.md` and `standing-requests.md` there first. The same folder holds `voice-and-captions.md`, `funnel.md`, `content-log.md`, the request log `REQUESTS.md` and `examples/inspiration.md`.
 
 ## Craft standard
 Every asset should look designed by hand by a senior designer, never generated, and be perfectly accurate. Read `references/craft.md` before building anything: build in layers, one light source with consistent two-layer shadows, real photos and materials, designer-grade typography, a strict grid, none of the AI tells. Rendering adds a finishing pass and a QA pass automatically.
 
 ## Taste
-`clients/agency-workplaces/requests.md` holds Vissey's design taste, learned from her feedback on real posts. Read it before every post. Whenever she reacts to a post ("too much text", "love this hook", "the red feels heavy"), add a short rule to that `requests.md` in the same turn as the fix and log the request in `clients/agency-workplaces/REQUESTS.md` (one-off content fixes like a typo are not taste).
+`clients/agency-workplaces/standing-requests.md` holds Vissey's design taste, learned from her feedback on real posts. Read it before every post. Whenever she reacts to a post ("too much text", "love this hook", "the red feels heavy"), add a short rule to that `standing-requests.md` in the same turn as the fix and log the request in `clients/agency-workplaces/REQUESTS.md` (one-off content fixes like a typo are not taste).
 
 ## Tagline
 AWA has no tagline. Don't invent one or treat a headline as a tagline. Every post carries its own headline and idea.
@@ -47,7 +47,7 @@ Work out from the message:
 Read `clients/agency-workplaces/content-log.md`, then search past chats (terms like "AWA static", "AWA carousel" or the topic) for anything made since the log was updated. A repeat of the same topic with the same angle and visual is a duplicate; a new angle on a known topic is fine (say what's different). Tell the user in one line what you checked.
 
 ### 3. Plan the concept
-Read `clients/agency-workplaces/brand.md`, `references/styles.md` and `clients/agency-workplaces/requests.md` before designing. Decide:
+Read `clients/agency-workplaces/brand.md`, `references/styles.md` and `clients/agency-workplaces/standing-requests.md` before designing. Decide:
 - **The hook**: under 12 words, specific, makes sense on first read (name who and what: "your team", "the pitch").
 - **The layout**: fresh by default. The templates are examples, not molds; reuse one only when it's clearly the best fit. In any batch, at least half the posts are new layouts. Never the same layout twice in a row (check the content log).
 - **The reference**: look at the approved references for the stage (`clients/agency-workplaces/examples/inspiration.md`) and say in one line which one you're borrowing from and what you're taking (layout, hierarchy, a device). Borrow structure, never another brand's look.
@@ -80,10 +80,10 @@ python3 scripts/make_reel.py path/to/reel.html out/reel-name.mp4 --preview
 The scripts install the fonts (Poppins, Anton, Caveat) on first run, embed the logo files, and print WARN lines for text that spills out of the canvas or its box. Dependencies: Python 3 with `playwright` (Chromium), `Pillow`, `numpy`, `pyspellchecker`; `scipy` and `ffmpeg` for Reels and animated carousels.
 
 ### 5. Look at it, then fix it
-Every render is supersampled, finished like a Photoshop export and checked by `qa.py` (spelling, curly quotes, em dashes, widows, small text, edge margins, overlaps, near-miss alignment, contrast, off-palette colour, emoji). For Reels and animated carousels, check frames as described in their reference files. Fix every WARN or confirm it is deliberate. Then open every PNG (every slide for carousels) and check it against `references/quality-checklist.md` and `clients/agency-workplaces/requests.md`: text overflow, collisions, anything cut off at slide edges (except seamless elements meant to cross them). Fix and re-render until it passes.
+Every render is supersampled, finished like a Photoshop export and checked by `qa.py` (spelling, curly quotes, em dashes, widows, small text, edge margins, overlaps, near-miss alignment, contrast, off-palette colour, emoji). For Reels and animated carousels, check frames as described in their reference files. Fix every WARN or confirm it is deliberate. Then open every PNG (every slide for carousels) and check it against `references/quality-checklist.md` and `clients/agency-workplaces/standing-requests.md`: text overflow, collisions, anything cut off at slide edges (except seamless elements meant to cross them). Fix and re-render until it passes.
 
 ### 6. Review
-Run an independent review of the finished post (rendered PNGs + caption) against `references/quality-checklist.md`, `clients/agency-workplaces/requests.md` and the hard rules in `clients/agency-workplaces/voice-and-captions.md`. It returns PASS or a short list of fixes. Fix, re-render and review again, max 2 fix rounds. If it still doesn't pass, don't deliver it as final: tell the user what's left.
+Run an independent review of the finished post (rendered PNGs + caption) against `references/quality-checklist.md`, `clients/agency-workplaces/standing-requests.md` and the hard rules in `clients/agency-workplaces/voice-and-captions.md`. It returns PASS or a short list of fixes. Fix, re-render and review again, max 2 fix rounds. If it still doesn't pass, don't deliver it as final: tell the user what's left.
 
 ### 7. Write the copy
 Follow `clients/agency-workplaces/voice-and-captions.md`: the AWA caption format (stage/format line, hook under 12 words, 2 to 4 short body lines, a CTA that matches the stage, 3 to 5 hashtags always including #AgencyWorkplaces, photos needed), plus a separate LinkedIn version (longer body, link in the comments). No em dashes. Reels also get the music style used and an optional trending sound. Never invent numbers, quotes or testimonials.
@@ -107,7 +107,7 @@ After delivering, give the new lines for `clients/agency-workplaces/content-log.
 - `references/formats.md`: sizes, templates, render flags, safe zones and copy limits per format. Read at step 1.
 - `clients/agency-workplaces/brand.md`: colours, logo, type, signature devices, photos, direction. Read before every design.
 - `references/backgrounds.md`: the soft red glow (the "maroon" look), solid red, white, textures, stock backgrounds. Read before every design.
-- `clients/agency-workplaces/requests.md`: Vissey's taste rules. Read before every post; add to it after every reaction and log the request in `clients/agency-workplaces/REQUESTS.md`.
+- `clients/agency-workplaces/standing-requests.md`: Vissey's taste rules. Read before every post; add to it after every reaction and log the request in `clients/agency-workplaces/REQUESTS.md`.
 - `references/styles.md`: the style library and scroll-stopping rules. Read at step 3.
 - `references/craft.md`: the hand-made standard (layers, light and shadow, materials, typography, grid, AI tells, finish pass, accuracy). Read for every asset.
 - `clients/agency-workplaces/examples/inspiration.md`: approved reference posts per stage and what to borrow. Read at step 3.

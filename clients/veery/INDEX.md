@@ -7,7 +7,7 @@ Veery is a client brand. There is no Veery brand kit in this repo yet, so `brand
 
 ## Files in this folder
 - `brand.md`: brand guidelines (colors, fonts, logo, tone, do and don't), all TBD for now
-- `requests.md`: standing preferences and special requests for graphic design
+- `standing-requests.md`: standing preferences and special requests for graphic design
 - `REQUESTS.md`: request log, newest first
 - `examples/`: approved examples and assets (`examples/README.md` lists them; none yet)
 

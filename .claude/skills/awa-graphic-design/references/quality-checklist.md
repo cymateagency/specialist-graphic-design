@@ -43,4 +43,4 @@ View every rendered PNG (every slide for carousels) and fix anything that fails 
 - [ ] Not a duplicate of something in the content log.
 
 ## Taste
-- [ ] Follows every rule in `clients/agency-workplaces/requests.md`. When flagging one, name the rule.
+- [ ] Follows every rule in `clients/agency-workplaces/standing-requests.md`. When flagging one, name the rule.

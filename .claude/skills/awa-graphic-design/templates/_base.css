@@ -30,13 +30,13 @@
 .aw.white .lg-l,.aw.paper .lg-l{display:none}.aw.white .lg-d,.aw.paper .lg-d{display:block}
 .aw.red .lg-l{display:none}.aw.red .lg-w{display:block}
 
-/* Header: logo top-left, small, with its own breathing room (taste rule in clients/agency-workplaces/requests.md: logo smaller, space above the copy) */
+/* Header: logo top-left, small, with its own breathing room (taste rule in clients/agency-workplaces/standing-requests.md: logo smaller, space above the copy) */
 .hdr-lg{position:absolute;left:96px;top:96px;height:48px;width:auto;z-index:5}
 
 
 /* Type: Poppins by default. Mix light (300) and bold (700/800) in one headline.
    Anton (.display) for big condensed statement headlines, all caps. Caveat (.hand) for short handwritten notes and stickers,
-   never inside a headline (clients/agency-workplaces/requests.md). */
+   never inside a headline (clients/agency-workplaces/standing-requests.md). */
 .display{font-family:var(--display);font-weight:400;letter-spacing:0;text-transform:uppercase;line-height:.98}
 .hand{font-family:var(--hand);font-weight:700;letter-spacing:0}
 .h{font-weight:800;letter-spacing:-.045em;line-height:1.0}
@@ -44,7 +44,7 @@
 .sub{font-weight:300;line-height:1.25;color:var(--ink)}
 .body{font-weight:400;line-height:1.42;color:var(--muted)}
 .hl{color:var(--accent-text)}
-.it-red{font-weight:300;font-style:italic;color:var(--accent-text)}  /* accent word: light italic red (clients/agency-workplaces/requests.md) */
+.it-red{font-weight:300;font-style:italic;color:var(--accent-text)}  /* accent word: light italic red (clients/agency-workplaces/standing-requests.md) */
 /* Red text on black/dark always uses Bright red #FF3B3B (--accent-text does this). On white and paper it's AWA Red; on red it's white. */
 
 /* Pills */

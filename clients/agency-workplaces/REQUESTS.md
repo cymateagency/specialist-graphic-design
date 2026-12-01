@@ -11,7 +11,7 @@ Every client-specific request or piece of info from the team, newest on top. Cop
 ## 2026-11-30: Client folder created in the repo restructure
 - Who: Wesley approved the restructure of this repo into the graphic design specialist (channel and thread: TBD)
 - Asked: Give every client its own folder in `clients/` and keep the skills in `.claude/skills/`.
-- Decisions: AWA's client files moved out of the awa-graphic-design skill into this folder: `brand-and-design.md` became `brand.md`, `taste.md` (Vissey's taste rules) became `requests.md`, `inspiration.md` moved to `examples/`, and `voice-and-captions.md`, `content-log.md` and `funnel.md` kept their names. The skill now reads them from here. New taste rules go into `requests.md`, and each request gets an entry in this log.
+- Decisions: AWA's client files moved out of the awa-graphic-design skill into this folder: `brand-and-design.md` became `brand.md`, `taste.md` (Vissey's taste rules) became `standing-requests.md`, `inspiration.md` moved to `examples/`, and `voice-and-captions.md`, `content-log.md` and `funnel.md` kept their names. The skill now reads them from here. New taste rules go into `standing-requests.md`, and each request gets an entry in this log.
 - Links: `clients/README.md`, `CLAUDE.md`
 
 ## 2026-11-19: awa-graphic-design skill added

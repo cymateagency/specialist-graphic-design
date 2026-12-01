@@ -44,7 +44,7 @@ AWA posts carry the logo only: no handles bar. The website is agencyworkplaces.c
 
 ## Type
 Three fonts, nothing else.
-- **Poppins**: everything by default. Headlines mix light (300) and bold (700/800) in one line, tight tracking (−0.04 to −0.05 em), tight leading (0.95 to 1.05). Body and sublines light or regular, 1.25 to 1.45 leading. The default soft look uses rounded Poppins headlines (requests.md).
+- **Poppins**: everything by default. Headlines mix light (300) and bold (700/800) in one line, tight tracking (−0.04 to −0.05 em), tight leading (0.95 to 1.05). Body and sublines light or regular, 1.25 to 1.45 leading. The default soft look uses rounded Poppins headlines (standing-requests.md).
 - **Anton** (`.display`): big condensed statement headlines, all caps (the "GOOD PEOPLE STAY WHERE THEY'RE SEEN" look), report-card grades, ticket titles. One Anton block per post at most.
 - **Caveat** (`.hand`): short handwritten notes, stickers, margin comments, polaroid captions. Short phrases only, never inside a headline.
 - Accent word in a headline: Poppins light italic in red (`.it-red`), or bold in an otherwise light line.
