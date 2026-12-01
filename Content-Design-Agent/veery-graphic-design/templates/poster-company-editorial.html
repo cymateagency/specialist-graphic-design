@@ -1,0 +1,35 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><title>Veery company editorial poster</title>
+<style>
+/* Veery company page, editorial poster, 1080x1350.
+   Used by the chapters Insight, The Build, Customer Story, Behind the Scenes, Veery Perspective.
+   Keep the masthead, margins and type scale; swap the chapter label, headline, dek and the VISUAL block.
+   Themes: class="cream" (default) or class="green" on .poster.
+   Visual: a real photo ({{PHOTO}}, render with --photo) OR a paper object OR a product card. Never an empty frame. */
+.poster{--bg:#F2EFE4;--ink:#1D2A25;--accent:#1D2A25;--muted:#4A514C;--rule:rgba(29,42,37,.28);--label:#724C1A;
+  width:1080px;height:1350px;box-sizing:border-box;position:relative;overflow:hidden;background:var(--bg);color:var(--ink);
+  font-family:Inter,Arial,sans-serif;padding:72px 88px 72px;display:flex;flex-direction:column}
+.poster.green{--bg:#1D2A25;--ink:#F2EFE4;--accent:#CEEA86;--muted:#A9B5AE;--rule:rgba(242,239,228,.28);--label:#CEEA86}
+.mast{display:flex;align-items:center;gap:28px;height:40px}
+.mast img{height:34px;width:auto}
+.mast .rule{flex:1;height:1px;background:var(--rule)}
+.mast .chapter{font-size:17px;font-weight:600;letter-spacing:4.5px;color:var(--label);white-space:nowrap}
+.head{margin-top:72px;font-family:'PT Serif',Georgia,serif;font-size:80px;line-height:1.02;letter-spacing:-1.6px}
+.head em{font-style:italic;color:var(--accent)}
+.dek{margin-top:28px;max-width:760px;font-size:28px;line-height:1.42;color:var(--muted)}
+.visual{position:relative;flex:1;margin-top:56px;min-height:0;border-radius:6px;overflow:hidden}
+.visual img.photo{width:100%;height:100%;object-fit:cover;display:block}
+.foot{display:flex;justify-content:space-between;align-items:center;margin-top:28px;font-size:17px;letter-spacing:2px;color:var(--muted)}
+</style></head><body>
+<div class="poster cream">
+  <div class="mast"><img src="{{LOGO_GREEN}}" alt="Veery"><div class="rule"></div><div class="chapter">VEERY PERSPECTIVE</div></div>
+  <!-- On class="green" swap {{LOGO_GREEN}} for {{LOGO}}. -->
+  <div class="head">Our founder, on the<br><em>Innovation Stage.</em></div>
+  <div class="dek">Vickey Li at CreTech New York. [Key point from the talk, confirmed by Vickey.]</div>
+  <div class="visual">
+  <!-- VISUAL START: example, a real photo. object-position picks the calm crop; never cover her face with text. -->
+    <img class="photo" src="{{PHOTO}}" alt="" style="object-position:50% 62%">
+  <!-- VISUAL END -->
+  </div>
+  <div class="foot"><span>VEERYOFFICES.COM</span><span>WORKPLACE OPERATIONS, HANDLED</span></div>
+</div>
+</body></html>

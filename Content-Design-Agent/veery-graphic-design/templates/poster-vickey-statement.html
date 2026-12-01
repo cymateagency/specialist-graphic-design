@@ -1,0 +1,46 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><title>Vickey Li statement poster</title>
+<style>
+/* Vickey Li's profile, statement poster, 1080x1350. Chapters: Founder POV, Insight, The Build, Behind the Scenes.
+   Sharp, few words, bold sans. Three modes on .poster:
+   class="cream"  : statement on paper; optional small SUPPORT block (a short list, one small object, or nothing)
+   class="green"  : same on deep green, for the strongest opinions
+   class="photo"  : full-bleed real photo ({{PHOTO}}, --photo), text over the calmest area, scrim at the edge only.
+                    Add "top" to put text at the top (scrim from the top edge) instead of the bottom. */
+.poster{--bg:#F2EFE4;--ink:#1A1F1C;--muted:#5E625C;--label:#724C1A;--line:rgba(26,31,28,.16);
+  width:1080px;height:1350px;box-sizing:border-box;position:relative;overflow:hidden;background:var(--bg);color:var(--ink);
+  font-family:Inter,Arial,sans-serif;padding:80px 88px 72px;display:flex;flex-direction:column}
+.poster.green{--bg:#1D2A25;--ink:#F2EFE4;--muted:#A9B5AE;--label:#CEEA86;--line:rgba(242,239,228,.2)}
+.poster.photo{--ink:#F7F4EC;--muted:rgba(247,244,236,.82);--label:#F2EFE4;--line:rgba(247,244,236,.3);background:#141C18}
+.bgphoto{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.scrim{position:absolute;left:0;right:0;bottom:0;height:56%;background:linear-gradient(to top,rgba(20,28,24,.9) 0%,rgba(20,28,24,.62) 45%,rgba(20,28,24,0) 100%)}
+.poster.top::after{content:'';position:absolute;left:0;right:0;bottom:0;height:22%;background:linear-gradient(to top,rgba(20,28,24,.7),rgba(20,28,24,0))}
+.poster.top .scrim{top:0;bottom:auto;background:linear-gradient(to bottom,rgba(20,28,24,.82) 0%,rgba(20,28,24,.45) 50%,rgba(20,28,24,0) 100%)}
+.layer{position:relative;z-index:1;display:flex;flex-direction:column;flex:1}
+.label{font-size:17px;font-weight:600;letter-spacing:4.5px;color:var(--label)}
+.spacer{flex:1}
+.spacer.top{flex:.55}
+.poster.photo:not(.top) .label{position:absolute;top:0;left:0}
+.head{font-weight:700;font-size:96px;line-height:1.03;letter-spacing:-2.2px}
+.sub{margin-top:34px;font-weight:500;font-size:40px;line-height:1.28;letter-spacing:-.6px;color:var(--muted);max-width:820px}
+.support{margin-top:56px}
+.list{border-top:1px solid var(--line)}
+.list div{font-size:30px;font-weight:500;padding:22px 0;border-bottom:1px solid var(--line);letter-spacing:-.3px}
+.sign{display:flex;align-items:center;gap:16px;margin-top:56px;padding-top:28px;border-top:1px solid var(--line)}
+.sign img{width:52px;height:52px;border-radius:999px;object-fit:cover;object-position:50% 22%}
+.sign b{font-size:22px;font-weight:700;display:block}
+.sign span{font-size:18px;color:var(--muted)}
+</style></head><body>
+<div class="poster cream">
+  <!-- PHOTO MODE ONLY: <img class="bgphoto" src="{{PHOTO}}" alt="" style="object-position:50% 30%"><div class="scrim"></div> -->
+  <div class="layer">
+    <div class="label">FOUNDER POV</div>
+    <div class="spacer top"></div>
+    <div class="head">Companies outsource IT, payroll and recruiting.</div>
+    <div class="sub">Why are they still running their offices themselves?</div>
+    <!-- SUPPORT START: optional. A short list (max 4 lines), one small object, or delete the block. -->
+    <!-- SUPPORT END -->
+    <div class="spacer"></div>
+    <div class="sign"><img src="{{AVATAR}}" alt=""><div><b>Vickey Li</b><span>Founder &amp; CEO, Veery</span></div></div>
+  </div>
+</div>
+</body></html>

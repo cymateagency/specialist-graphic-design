@@ -1,0 +1,32 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><title>Vickey Li animated post (GIF + MP4)</title>
+<style>
+.poster{width:1080px;height:1350px;box-sizing:border-box;position:relative;overflow:hidden;background:#1D2A25;color:#F2EFE4;font-family:Inter,Arial,sans-serif;padding:80px 88px 72px;display:flex;flex-direction:column}
+.label{font-size:17px;font-weight:600;letter-spacing:4.5px;color:#CEEA86}
+.sub{margin-top:120px;font-weight:500;font-size:40px;line-height:1.28;letter-spacing:-.6px;color:#A9B5AE;max-width:820px}
+.lines{margin-top:44px}
+.l{font-weight:700;font-size:108px;line-height:1.06;letter-spacing:-3px;white-space:nowrap}
+.sign{display:flex;align-items:center;gap:16px;margin-top:auto;padding-top:28px;border-top:1px solid rgba(242,239,228,.2)}
+.sign img{width:52px;height:52px;border-radius:999px;object-fit:cover;object-position:50% 22%}
+.sign b{font-size:22px;font-weight:700;display:block}
+.sign span{font-size:18px;color:#A9B5AE}
+.anim{will-change:opacity,transform}
+.bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 30%;transform-origin:55% 45%;filter:saturate(.9)}
+.scrim{position:absolute;inset:0;background:linear-gradient(180deg,rgba(29,42,37,.96) 0%,rgba(29,42,37,.9) 42%,rgba(29,42,37,.55) 66%,rgba(29,42,37,.4) 80%,rgba(20,28,24,.9) 100%)}
+.poster>*:not(.bg):not(.scrim){position:relative}
+</style></head><body>
+<!-- Vickey Li's profile, animated statement, 1080x1350, built with scripts/make_gif.py.
+     Example: Founder POV, three lines revealing over mood background 07 under a deep-green scrim.
+     Rules (formats.md, "Animated GIF"): always a background, kept STILL; only elements with an id animate,
+     one at a time. Text sits on the darkest part of the scrim. Swap the background token, label, lead-in and lines. -->
+<div class="poster">
+  <img class="bg" src="{{BG_MOOD_7}}" alt=""><div class="scrim"></div>
+  <div class="label">FOUNDER POV</div>
+  <div class="sub">The next generation of<br>workplace experience will be</div>
+  <div class="lines">
+    <div class="l anim" id="r1">Hospitality-led.</div>
+    <div class="l anim" id="r2">AI-powered.</div>
+    <div class="l anim" id="r3">Locally delivered.</div>
+  </div>
+  <div class="sign"><img src="{{AVATAR}}" alt=""><div><b>Vickey Li</b><span>Founder &amp; CEO, Veery</span></div></div>
+</div>
+</body></html>
