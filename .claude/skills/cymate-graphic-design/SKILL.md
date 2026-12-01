@@ -10,7 +10,15 @@ Ken runs content for Cymate, a US-based B2B cold outbound agency. Cymate's socia
 The brand should feel premium and high-production but never stiff: dynamic, fun, stylish or realistic depending on the idea. Every post has to make someone stop scrolling and read, so trend-led and pop-culture hooks are welcome. Earlier rounds were sent back for being too minimalist or robotic, so every design needs real substance and a production-ready finish. Only finished work is shown.
 
 ## Client rules
-Cymate's rules (the house style) live in `clients/cymate/`. Paths that start with `clients/` are from the repo root (from this skill folder that is `../../../clients/cymate/`); `references/`, `templates/`, `scripts/` and `assets/` are inside this skill folder. Read `INDEX.md`, `brand.md` and `standing-requests.md` there first. The same folder holds `voice-and-captions.md`, `content-log.md`, the request log `REQUESTS.md` and `examples/` (the inspiration board and its images). This skill is not for Veery or other client brands: Veery's rules live in `clients/veery/`, and Cymate's house style is never used there.
+Cymate's rules (the house style) live in `clients/cymate/`. Every path in this skill that starts with `clients/cymate/` means that folder, wherever this skill runs:
+- **Uploaded skill (Claude app):** `clients/cymate/` sits inside this skill folder, next to this SKILL.md. The upload bundle is built by `scripts/package-skill.py` in the specialist-graphic-design repo; its `BUNDLE.md` says which commit it came from.
+- **Repo checkout (Claude Code):** `clients/cymate/` is at the repo root, three levels up from this skill folder (`../../../clients/cymate/`).
+
+Use whichever of the two exists (inside this skill folder first). `references/`, `templates/`, `scripts/` and `assets/` are always inside this skill folder. Read `INDEX.md`, `brand.md` and `standing-requests.md` there first. The same folder holds `voice-and-captions.md`, `content-log.md`, the request log `REQUESTS.md` and `examples/` (the inspiration board and its images).
+
+In an uploaded skill those files are a read-only copy. When a rule or a log should change (a new standing request, a request log entry, content log lines), write out the exact new lines and name the file they belong in; the team saves them in the repo by its logging rule (`CLAUDE.md` there), and the bundle is rebuilt.
+
+This skill is not for Veery or other client brands: Veery's rules live in the repo's `clients/veery/` (not part of this skill's bundle), and Cymate's house style is never used there.
 
 ## Craft standard
 Every asset should look designed by hand in Photoshop by a senior designer, never generated or robotic, and be perfectly accurate. Read `references/craft.md` before building anything: build in layers, one light source with consistent two-layer shadows, real materials and photos, designer-grade typography, a strict grid, none of the AI tells. Rendering adds a finishing pass and a QA pass automatically.

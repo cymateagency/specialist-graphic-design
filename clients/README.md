@@ -4,7 +4,7 @@ One folder per client: `clients/<slug>/`. The slug is lowercase with hyphens (`a
 
 | File | What it holds |
 | --- | --- |
-| `INDEX.md` | Short overview of the client and what each file in the folder holds. Read it first. The run-agent loader needs it: `CLIENT=<slug> run-agent.sh ...` loads `clients/<slug>/` from the target repo, plus `brand.md` from the other specialist repos. |
+| `INDEX.md` | Short overview of the client and what each file in the folder holds. Read it first. The run-agent loader and `scripts/package-skill.py` need it: `CLIENT=<slug> run-agent.sh ...` loads `clients/<slug>/` from the target repo, plus `brand.md` from the other specialist repos. |
 | `brand.md` | Brand guidelines: colors, fonts, logo, tone, do and don't. |
 | `standing-requests.md` | Special requests and standing preferences for graphic design. |
 | `REQUESTS.md` | Running request log, newest on top: date, who asked (Slack name, channel), what they asked, decisions, links. |
@@ -17,9 +17,9 @@ The standing preferences file is `standing-requests.md`, not `requests.md`: on m
 Other files are fine when `INDEX.md` lists them (for example a status file or a style spec).
 
 ## How to add or update
-- **This repo is public.** Anything committed here can be read by anyone. Until Wesley decides whether to make it private, save only what the client has already made public (for example the colors and fonts on their live site). Keep private client details (contacts, unpublished work, approvals, internal notes) out of this repo and ask Wesley where they go.
+- **Client logging is OFF in this repo while it is public.** Anything committed here can be read by anyone. Until Wesley makes this repo private, do not save private client facts here: save them in the client's folder in the matching private specialist repo (`specialist-ai-search` or `specialist-video-editing`), or hold them and flag them to Wesley. The bullets below apply once it is private.
 - New client: copy `clients/_template/` to `clients/<slug>/`, replace every `<...>`, and list each file in `INDEX.md`.
-- Every new client fact or special request from the team: follow the logging rule in this repo's `CLAUDE.md` (save it here, add a dated entry to `REQUESTS.md`, commit and push).
+- Every new client fact or special request from the team: follow the logging rule in this repo's `CLAUDE.md` (save it here, add a dated entry to `REQUESTS.md`, open a pull request; never push client facts straight to `main`).
 - Facts carry a date and a source. Unknown = TBD. Never invent. A changed fact gets marked SUPERSEDED, not deleted.
 - No passwords, keys or tokens here, ever. Write where a credential lives instead.
 
