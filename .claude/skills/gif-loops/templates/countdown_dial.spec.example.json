@@ -1,0 +1,11 @@
+{
+  "number": "3",
+  "unit": "days",
+  "line": "until",
+  "event_name": "Launch Week",
+  "_event_logo": "Optional: a logo file path relative to this spec, used instead of event_name.",
+  "pill": "HOSTED BY",
+  "tag": "Product launch",
+  "footer": ["Kickoff", "Tue, Mar 3", "10:00 AM ET"],
+  "loop": 4
+}
