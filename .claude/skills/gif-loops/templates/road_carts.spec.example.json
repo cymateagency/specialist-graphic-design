@@ -1,0 +1,10 @@
+{
+  "tag": "AI agents · for founders",
+  "kicker": "founders, start here",
+  "title": ["Teach the agent", "one job."],
+  "sub": "Pick work you know well. Then teach the agent",
+  "sub_accent": "how you do it.",
+  "stations": {"context": "Context", "research": "Research", "list": "List", "draft": "Draft", "send": "Send", "review": "Review"},
+  "booth_note": "that’s you",
+  "footer_note": "wrong? add context. don’t just regenerate."
+}

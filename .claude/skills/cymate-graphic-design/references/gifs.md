@@ -1,5 +1,7 @@
 # Looping GIFs (LinkedIn)
 
+> The brand-neutral version of this kit is the `gif-loops` skill (`.claude/skills/gif-loops`): the same engine and scenes, themed per client. For Cymate it reads `clients/cymate/gif-theme.json`. The Cymate-only scenes below stay here.
+
 Simple illustrated scenes where one or two things loop forever: envelopes riding a conveyor between stations, a belt sliding, lamps blinking, a badge popping. Inspired by ColdIQ's "GTM Factory" GIF (warm, top-down, labelled stations, a CTA pill). First Cymate example: G01 "Inside the Outbound Factory".
 
 ## Concept library (rotate these, don't repeat one look)

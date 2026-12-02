@@ -1,0 +1,17 @@
+{
+  "name": "Example Co",
+  "_note": "A made-up light brand for testing the templates on a light ground. Replace every value with the client's own.",
+  "colors": {
+    "bg": "#F3F5FA",
+    "text": "#1B1F2A",
+    "muted": "#5B6275",
+    "accent": "#E2483D",
+    "paper": "#FFFFFF",
+    "highlight": "#2D5BE3"
+  },
+  "fonts": {
+    "display": {"family": "Archivo Black", "weight": 400, "source": "google", "uppercase": true},
+    "body": {"family": "DM Sans", "weight": 500, "bold": 700, "source": "google"},
+    "label": {"family": "IBM Plex Mono", "weight": 600, "source": "google"}
+  }
+}
