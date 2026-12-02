@@ -13,7 +13,7 @@ The posted series (samples: 50+ Reply Velocity, Why Us, Ways to Say I Love You, 
 Professional, sharp, clean, and a little fun, so enterprise buyers trust Cymate on sight: polished visuals, clear writing, and proof we know our stuff. In practice: premium finish over gimmicks, restraint over noise, specific expertise over hype, and playfulness as seasoning, never the whole dish. Trend and meme posts still have to look like a serious company made them.
 
 ## Background
-- **Default: near-black (`#070707`) with a soft charcoal lift in one corner and a faint warm orange ember in the other.** No blue anywhere: no blue haze, no blue gradients, no blue glows, no blue dots, no blue UI accents. (The blue haze was retired in November 2026.)
+- **Default: near-black (`#070707`) with a soft charcoal lift in one corner and a faint warm orange ember in the other.** No blue anywhere: no blue haze, no blue gradients, no blue glows, no blue dots, no blue UI accents. (The blue haze was retired in November 2026.) The one exception is IGNITE, Cymate's annual GTM hackathon, which has its own blue-and-purple campaign look: see `ignite.md`.
 - Add depth with **one texture**, not colour: neutral dot halftone (`tx-dots`), fine grid (`tx-grid`), film grain (built into the header), topographic or wave line art drawn in SVG, or a darkened photo (`tx-photo`, user-supplied via `--bg`).
 - **Burnt orange** (`cm orange`) is an occasional variety option, at most about one post in four.
 - **Off-white paper** (`cm paper`) for object-pun and big-type posts (see `clients/cymate/examples/inspiration.md` #3 to #5), about one post in five; the header switches to the dark wordmark on its own. Plain grey `cm light` only when asked.
@@ -61,6 +61,16 @@ Every single-image poster ends with the social pill (`{{SOCIAL_BAR}}`): YouTube 
 - **Inter** for body copy and realistic UI text.
 - **Display faces by mood**, one per design: Bungee (blocky, techy), Luckiest Guy (fun, meme), Rubik Dirt (distressed, gritty), Anton (tall, news), Archivo Black (bold), Unbounded (chunky, wrapped-style), Space Grotesk (techy), Instrument Serif italic (premium contrast), Permanent Marker (handwritten note), IBM Plex Mono (labels, data).
 - Poppins has no arrow glyph: draw arrows as inline SVG.
+
+## Website type (cymate.io)
+> Added 2026-12-01; source: cymate.io (checked 2026-11-29). First used on A01 "Teach the agent one job".
+
+cymate.io sets its type differently from the Poppins house face above. When the team asks for "the website's fonts" or "the orange squiggly font", use this system (`scripts/render.py` loads all three):
+- **Mohave** 600, uppercase, for big headlines ("BUILT FOR CHAMPIONS.", "THE EVERBOUND SYSTEM."): the full stop is orange `#FD5E02`, and 1 to 3 key words can be orange too ("ONE CHANNEL BOOKS **TODAY**,").
+- **Satoshi** 500 and 700 for subheads, body and small uppercase letter-spaced labels in orange ("01 · TODAY").
+- **Rock Salt** in orange `#FD5E02` for short handwritten kickers and notes ("We are", "Our Manifesto"): the "orange squiggly font".
+- An orange hand-drawn underline under one key phrase ("one connected system").
+- Black grounds, light text `#EEEEEE`, muted text `#A4A4A4`, dark cards with thin borders, thin orange connector lines in diagrams.
 
 ## Signature elements
 - Gradient-outline kicker pill (`.kpill`) and gradient-filled pill (`.gpill`).
