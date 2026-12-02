@@ -1,0 +1,30 @@
+{
+  "name": "Cymate",
+  "_note": "Theme for the gif-loops skill (.claude/skills/gif-loops), from brand.md: the cymate.io website type and the house colours. The logo and mascot paths point into the cymate-graphic-design skill, so they resolve in a repo checkout. For IGNITE work use ignite.md instead of this theme.",
+  "colors": {
+    "bg": "#0A0908",
+    "text": "#EEEEEE",
+    "muted": "#A4A4A4",
+    "accent": "#FD5E02",
+    "accent2": "#C24600",
+    "accent3": "#FFB27A",
+    "ink": "#EFE6DA",
+    "paper": "#F4ECE1",
+    "dark": "#141210",
+    "surface": "#201C19",
+    "surface2": "#2A2622",
+    "line": "#3A332C",
+    "road": "#181513",
+    "road_edge": "#2E2924",
+    "grid": "#1A1816",
+    "highlight": "#FFB27A"
+  },
+  "fonts": {
+    "display": {"family": "Mohave", "weight": 600, "source": "google", "uppercase": true},
+    "body": {"family": "Satoshi", "weight": 500, "bold": 700, "source": "fontshare"},
+    "label": {"family": "Satoshi", "weight": 700, "source": "fontshare"},
+    "script": {"family": "Rock Salt", "weight": 400, "source": "google"}
+  },
+  "logo": {"file": "../../.claude/skills/cymate-graphic-design/assets/wordmark-white.png", "height": 30},
+  "mascot": {"file": "../../.claude/skills/cymate-graphic-design/assets/mascot-icon.png"}
+}

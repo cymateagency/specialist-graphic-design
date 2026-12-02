@@ -1,0 +1,17 @@
+{
+  "name": "Example Studio",
+  "_note": "A made-up brand for testing the templates. Copy it, then replace every value with what the client's brand.md says.",
+  "colors": {
+    "bg": "#0F1416",
+    "text": "#F1F5F2",
+    "muted": "#9AA8A3",
+    "accent": "#2BD4A7",
+    "highlight": "#FFC857"
+  },
+  "fonts": {
+    "display": {"family": "Space Grotesk", "weight": 700, "source": "google"},
+    "body": {"family": "Inter", "weight": 500, "bold": 700, "source": "google"},
+    "label": {"family": "JetBrains Mono", "weight": 600, "source": "google"},
+    "script": {"family": "Caveat", "weight": 700, "source": "google"}
+  }
+}

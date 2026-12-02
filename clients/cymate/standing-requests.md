@@ -15,3 +15,6 @@ The rules below are quoted from the cymate-graphic-design skill (`.claude/skills
 - No cyan and no old logo: "Never use cyan, the old hex icon, or a retyped wordmark." (2026-11-16; src: cymate-graphic-design SKILL.md)
 - Real numbers only: "Use only real numbers and results, never invented ones" (2026-11-16; src: cymate-graphic-design SKILL.md)
 - Animated carousels: "Every carousel is animated by default: one MP4 per slide so it plays as people swipe" (2026-11-16; src: cymate-graphic-design SKILL.md)
+- IGNITE graphics follow IGNITE's own look in `ignite.md` (blue and purple included), so they match the IGNITE posts and cymate.io/ignite: "Make sure that we are aligning with branding" (2026-11-29; src: Wesley, Claude Code session, IGNITE countdown GIF)
+- "The orange squiggly font" means Rock Salt, part of the cymate.io type in `brand.md` (Mohave, Satoshi, Rock Salt); use that system when the team asks for the website's fonts (2026-11-29; src: Wesley, Claude Code session, A01 GIF)
+- LinkedIn GIFs that explain an idea: "minimal, but very easy to understand, but very attention-grabbing", and "the animation itself is very fun to watch". Use reference posts for the idea only: "don't just copy the entire thing" (2026-11-29; src: Wesley, Claude Code session, A01 GIF)

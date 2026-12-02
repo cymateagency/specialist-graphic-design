@@ -9,7 +9,9 @@ Cymate (cymate.io, @cymate.io on Instagram) is a US-based B2B cold outbound agen
 - Cymate's brand and this folder are never used in client work (see `CLAUDE.md`).
 
 ## Files in this folder
-- `brand.md`: background, colours, logo, social bar, type, signature elements, Wesley rules, direction
+- `brand.md`: background, colours, logo, social bar, type (house type and the cymate.io website type), signature elements, Wesley rules, direction
+- `gif-theme.json`: Cymate's theme for the brand-neutral `gif-loops` skill (cymate.io type, house colours, wordmark and mascot); not for IGNITE work
+- `ignite.md`: the IGNITE campaign look (Cymate's annual GTM hackathon): colours, type, logo, lockups; it replaces the house defaults for IGNITE work only
 - `standing-requests.md`: standing requests and preferences for Cymate graphics, quoted from the skill
 - `REQUESTS.md`: request log, newest first
 - `voice-and-captions.md`: Cymate voice, the facts rule, the four-part caption, platform versions, hashtags

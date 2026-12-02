@@ -44,7 +44,14 @@ FONTS = {
     "PermanentMarker-Regular.ttf": ("apache/permanentmarker/PermanentMarker-Regular.ttf", "Permanent Marker", "normal", "400"),
     "IBMPlexMono-Regular.ttf": ("ofl/ibmplexmono/IBMPlexMono-Regular.ttf", "IBM Plex Mono", "normal", "400"),
     "IBMPlexMono-SemiBold.ttf": ("ofl/ibmplexmono/IBMPlexMono-SemiBold.ttf", "IBM Plex Mono", "normal", "600"),
+    # IGNITE campaign labels (clients/cymate/ignite.md)
+    "JetBrainsMono.ttf": ("ofl/jetbrainsmono/JetBrainsMono%5Bwght%5D.ttf", "JetBrains Mono", "normal", "100 800"),
+    # cymate.io type (clients/cymate/brand.md, "Website type"): Mohave headlines, Rock Salt orange notes
+    "Mohave.ttf": ("ofl/mohave/Mohave%5Bwght%5D.ttf", "Mohave", "normal", "300 700"),
+    "RockSalt-Regular.ttf": ("apache/rocksalt/RockSalt-Regular.ttf", "Rock Salt", "normal", "400"),
 }
+# Fontshare faces (not on Google Fonts; free ITF licence, fetched at first run, never committed): slug -> (family, weights)
+FONTSHARE = {"satoshi": ("Satoshi", (500, 700))}
 EMOJI = ("NotoColorEmoji-Regular.ttf", "ofl/notocoloremoji/NotoColorEmoji-Regular.ttf")
 EMOJI_RE = re.compile("[\U0001F300-\U0001FAFF\u2600-\u27BF]")
 
@@ -72,6 +79,20 @@ def ensure_fonts(need_emoji=False):
         faces.append(
             f"@font-face{{font-family:'{family}';font-style:{style};font-weight:{weight};src:url('file://{dest}')}}"
         )
+    for slug, (family, weights) in FONTSHARE.items():  # cymate.io body face (Satoshi)
+        for wt in weights:
+            dest = FONT_DIR / f"{family}-{wt}.woff2"
+            if not dest.exists():
+                try:
+                    req = urllib.request.Request(f"https://api.fontshare.com/v2/css?f[]={slug}@{wt}&display=swap",
+                                                 headers={"User-Agent": "Mozilla/5.0"})
+                    css = urllib.request.urlopen(req, timeout=20).read().decode()
+                    url = re.search(r"url\('(//[^']+\.woff2)'\)", css).group(1)
+                    urllib.request.urlretrieve("https:" + url, dest)
+                except Exception as e:
+                    print(f"WARN font download failed: {family} {wt} ({e})")
+                    continue
+            faces.append(f"@font-face{{font-family:'{family}';font-style:normal;font-weight:{wt};src:url('file://{dest}')}}")
     return "\n".join(faces)
 
 

@@ -16,4 +16,4 @@ Small files only (images and PDFs of a few MB at most). Link big media (video, r
 - `inspiration/08-official-linkedin-banner-champions.jpg`: Cymate's own LinkedIn banner, the official "Champions" look (`champions/gen_champions_banner.py` and `champions/gen_champions_variants.py`)
 
 ## Logo files
-The official logo set (wordmark, stacked logo, mascot, monograms; PNG + SVG) stays in the skill folder so the render script can embed it: `.claude/skills/cymate-graphic-design/assets/brand/`. `clients/cymate/brand.md` says which file goes where.
+The official logo set (wordmark, stacked logo, mascot, monograms; PNG + SVG) stays in the skill folder so the render script can embed it: `.claude/skills/cymate-graphic-design/assets/brand/`. `clients/cymate/brand.md` says which file goes where. The IGNITE Season 2 logo is there too (`ignite-season-2.png`, from cymate.io/ignite); `clients/cymate/ignite.md` says how to use it.
