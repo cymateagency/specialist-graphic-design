@@ -1,0 +1,52 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><title>Veery product flow poster</title>
+<style>
+/* Veery company page, product-led explainer, 1080x1350. Chapter: Veery Perspective (or Insight).
+   Shows how Veery works as a calm 4-step system. Cards are generic and simplified, never a copy of Slack's
+   or VeeryOS's real UI. Use only approved facts in the result strip. Swap step labels and card contents. */
+.poster{width:1080px;height:1350px;box-sizing:border-box;position:relative;overflow:hidden;background:#F2EFE4;color:#1D2A25;
+  font-family:Inter,Arial,sans-serif;padding:72px 88px 64px;display:flex;flex-direction:column}
+.mast{display:flex;align-items:center;gap:28px;height:40px}
+.mast img{height:34px}
+.mast .rule{flex:1;height:1px;background:rgba(29,42,37,.28)}
+.mast .chapter{font-size:17px;font-weight:600;letter-spacing:4.5px;color:#724C1A}
+.head{margin-top:56px;font-family:'PT Serif',Georgia,serif;font-size:70px;line-height:1.03;letter-spacing:-1.4px}
+.head em{font-style:italic}
+.steps{flex:1;display:flex;flex-direction:column;justify-content:center;gap:22px;margin-top:20px}
+.step{display:grid;grid-template-columns:300px 1fr;gap:36px;align-items:center}
+.n{display:flex;gap:18px;align-items:flex-start}
+.n i{font-style:normal;flex:none;width:44px;height:44px;border-radius:999px;background:#1D2A25;color:#F2EFE4;font-size:19px;font-weight:600;display:flex;align-items:center;justify-content:center}
+.n b{display:block;font-size:16px;font-weight:600;letter-spacing:3.2px;margin-top:3px;line-height:1.35}
+.n span{display:block;font-size:19px;color:#5E625C;margin-top:6px;line-height:1.35}
+.card{background:#FBF9F3;border:1px solid rgba(29,42,37,.1);border-radius:14px;padding:20px 24px;box-shadow:0 1px 2px rgba(20,28,24,.06),0 14px 30px rgba(20,28,24,.08);font-size:19px;line-height:1.4}
+.row{display:flex;justify-content:space-between;gap:16px;padding:6px 0}
+.k{color:#7A7F79;font-size:15px;letter-spacing:1.6px;font-weight:600}
+.pill{background:#E4EDCF;color:#2F4A1E;border-radius:999px;padding:4px 12px;font-size:14px;font-weight:600}
+.slip{font-family:'IBM Plex Mono',monospace;background:#FFFDF7;border-radius:3px;transform:rotate(-1deg);border:none}
+.result{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid rgba(29,42,37,.25);padding-top:24px;margin-top:8px}
+.result div{padding-right:18px}
+.result b{display:block;font-family:'PT Serif',Georgia,serif;font-size:40px;font-weight:400;letter-spacing:-.6px}
+.result span{font-size:17px;color:#5E625C;line-height:1.35;display:block;margin-top:4px}
+</style></head><body>
+<div class="poster">
+  <div class="mast"><img src="{{LOGO_GREEN}}" alt="Veery"><div class="rule"></div><div class="chapter">VEERY PERSPECTIVE</div></div>
+  <div class="head">From one Slack message<br>to a <em>finished job.</em></div>
+  <div class="steps">
+    <div class="step"><div class="n"><i>1</i><div><b>THE ASK</b><span>One line, wherever your team already talks.</span></div></div>
+      <div class="card"><div class="k"># OFFICE</div><div style="margin-top:8px"><b>Alex</b> &nbsp;<span style="color:#7A7F79;font-size:15px">10:24 AM</span></div><div style="margin-top:4px">We’re low on coffee again. Can someone sort it this week?</div></div></div>
+    <div class="step"><div class="n"><i>2</i><div><b>CONTEXT</b><span>Office Memory already knows the details.</span></div></div>
+      <div class="card"><div class="row"><span style="font-weight:600">VeeryOS</span><span class="pill">Request captured</span></div>
+        <div class="row" style="border-top:1px solid rgba(29,42,37,.1)"><span class="k">USUAL ORDER</span><span>Whole bean, medium roast</span></div>
+        <div class="row"><span class="k">DROP-OFF</span><span>Kitchen, top shelf</span></div></div></div>
+    <div class="step"><div class="n"><i>3</i><div><b>HUMAN SERVICE</b><span>Real people, a real service network.</span></div></div>
+      <div class="card slip"><div class="row"><span>SERVICE SLIP</span><span>KITCHEN</span></div><div style="border-top:2px dashed #B7B9AF;margin:8px 0"></div>
+        <div class="row"><span>Restock coffee</span><span><svg width="20" height="16" viewBox="0 0 20 16"><path d="M2 8.5l5 5L18 2" fill="none" stroke="#1D2A25" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></span></div><div class="row"><span>Check fridge</span><span><svg width="20" height="16" viewBox="0 0 20 16"><path d="M2 8.5l5 5L18 2" fill="none" stroke="#1D2A25" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></span></div></div></div>
+    <div class="step"><div class="n"><i>4</i><div><b>CLOSED LOOP</b><span>Done, confirmed, remembered next time.</span></div></div>
+      <div class="card"><div class="row"><span style="font-weight:600">Restocked and ready.</span><span class="pill">Done</span></div><div style="color:#5E625C">Anything else you need?</div></div></div>
+  </div>
+  <div class="result">
+    <div><b>90 min</b><span>average human response</span></div>
+    <div><b>24 hours</b><span>to resolve most requests</span></div>
+    <div><b>~50 hours</b><span>back every month, per office</span></div>
+  </div>
+</div>
+</body></html>
