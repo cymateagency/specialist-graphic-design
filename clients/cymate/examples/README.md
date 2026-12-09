@@ -17,3 +17,10 @@ Small files only (images and PDFs of a few MB at most). Link big media (video, r
 
 ## Logo files
 The official logo set (wordmark, stacked logo, mascot, monograms; PNG + SVG) stays in the skill folder so the render script can embed it: `.claude/skills/cymate-graphic-design/assets/brand/`. `clients/cymate/brand.md` says which file goes where. The IGNITE Season 2 logo is there too (`ignite-season-2.png`, from cymate.io/ignite); `clients/cymate/ignite.md` says how to use it.
+
+## Character GIFs
+Short looping LinkedIn GIFs where the mascot is the star of a little story: it does something, something goes wrong or right, and there is a payoff. This is the style to follow for GIFs. Wesley approved it on 2026-12-08 after G09 ("It tells a story. It's like an animation... We should do more of that"). Each GIF has an MP4 twin for Instagram, kept out of the repo because it is video. The content log (`content-log.md`) has the full beat list for each one.
+- `gifs/G09-five-percent-autopilot.gif`: light. The mascot cruises on autopilot past list, sequence and sending machines, then has to take the wheel at "the offer" fork. Approved by Wesley 2026-12-08 as the model.
+- `gifs/G10-who-cares-if-ai-made-it.gif`: dark. The mascot watches "made with AI" clips from a couch, laughs, gets hooked and books a call, and "Made by AI?" gets struck out.
+- `gifs/G11-why-pay-twice.gif`: light. The mascot sorts contact cards into an ENRICH machine; only the missing ones go in, and a receipt prints "PAID TWICE: 0".
+- `gifs/G12-did-your-email-land.gif`: dark. A sparkly AI-polished email lands in spam through a leaky pipe; the mascot puts on a hard hat, fixes the SPF, DKIM and DMARC joints, and plain emails reach the inbox and get a reply.
