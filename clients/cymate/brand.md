@@ -51,7 +51,8 @@ Render tokens: `{{LOGO}}` white wordmark, `{{LOGO_DARK}}` dark wordmark, `{{ICON
 - Use white versions on black, orange and photo backgrounds; dark versions only on light backgrounds.
 - There is no official horizontal lockup (mascot beside the wordmark). Don't assemble one; use the stacked logo, or the wordmark and mascot as separate elements (like the header).
 - Don't recolour, stretch, crop, outline, rotate or add effects (the soft drop shadow on the header mascot is the only exception). Keep clear space around each mark of at least the height of the orange dot.
-- The mascot can be a character in posts (peeking from an edge, reacting, holding a prop), always as the supplied artwork; never redraw or restyle it.
+- The mascot can be a character in posts (peeking from an edge, reacting, wearing a prop such as sunglasses or a hard hat), always as the supplied artwork; never redraw or restyle it.
+- The mascot is only ever the head. Never draw it a body, arms or hands (Wesley, 2026-12-08: "I don't like the fact that you give my mascot a body. I think that's going to ruin our brand."). Frame the head so the rest is naturally hidden: a car door (G09), a booth or cab window, a counter. Machines and vehicles do the hand work (a crane arm, a flipper, a horn).
 
 ## Social bar
 Every single-image poster ends with the social pill (`{{SOCIAL_BAR}}`): YouTube @CymateLLC, Instagram @cymate.io, LinkedIn Cymate, website cymate.io. Carousels show it on the last slide only.
